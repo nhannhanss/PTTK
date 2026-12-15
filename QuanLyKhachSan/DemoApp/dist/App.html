@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hệ thống điều phối đặt phòng, lưu trú, buồng phòng và trợ lý AI vận hành khách sạn.">
+  <meta name="theme-color" content="#12213A">
+  <title>Lưu trú | Quản lý khách sạn</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B37A34' stroke-width='2'%3E%3Cpath d='M4 21V10a8 8 0 0 1 16 0v11M2 21h20'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="hotel.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Đến nội dung chính</a>
+  <div id="app"></div>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-description">
+    <form method="dialog" class="stack">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-description" class="muted"></p>
+      <div class="actions dialog-actions">
+        <button class="button secondary" value="cancel" autofocus>Quay lại</button>
+        <button class="button danger" value="confirm" id="confirm-action"></button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="receipt-dialog" class="receipt-dialog" aria-labelledby="receipt-title">
+    <div id="receipt-content"></div>
+  </dialog>
+  <noscript><p class="no-script">Bật JavaScript để sử dụng hệ thống quản lý khách sạn.</p></noscript>
+</body>
+</html>
